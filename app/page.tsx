@@ -122,8 +122,8 @@ export default function Page() {
             <p className="location">Vietnam · UTC+7</p>
           </div>
           <address>
-            <a className="contact-email" href="mailto:contact@birrii.dev">
-              contact@birrii.dev<PixelArrow />
+            <a className="contact-email" href="mailto:me@birrii.dev">
+              me@birrii.dev<PixelArrow />
             </a>
             <ul className="social-links">
               <li><a href="https://github.com/callmebirri">GitHub<PixelArrow /></a></li>
