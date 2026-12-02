@@ -48,7 +48,7 @@ export default function RootLayout({
     <html lang="en" className={pixel.variable}>
       <body>
         {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        <Analytics />
         <SpeedInsights />
       </body>
     </html>
